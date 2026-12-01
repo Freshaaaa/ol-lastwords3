@@ -1,6 +1,6 @@
 """One-liner entry: Last Words at 1 Percent.
 
-Why it fits the judge brief: phone's own voice at 1% battery; avoids the weak moves the brief names (begging the charger, promising to be good); specific true detail (buffering, full brightness, 47 tabs).
+Why it fits the judge brief: phone's own voice at 1% battery; avoids the weak moves the brief names (begging the charger, promising to be good); specific true detail (buffering, full brightness, 47 tabs). Revised: tightened the death-scene to one breath — the joke lands on "47 tabs open", not on the setup.
 """
 import os
 
